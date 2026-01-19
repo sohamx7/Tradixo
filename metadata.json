@@ -1,0 +1,7 @@
+{
+  "name": "Tradixo",
+  "description": "A high-performance marketplace for gamers to buy, sell gaming accounts, and connect through community chat with AI-powered assistance",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

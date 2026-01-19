@@ -1,0 +1,5 @@
+Verified Marketplace: A centralized hub where gamers can browse, filter, and purchase premium accounts for titles like Valorant, League of Legends, and Genshin Impact. Each listing includes detailed specifications like rank, level, and rare inventory items.
+AI-Powered Selling: The "Sell" module includes a specialized Gemini-powered description generator. Sellers can input raw account stats, and the AI crafts a high-converting, professional sales pitch to attract buyers.
+Secure Escrow Payments: An integrated, encrypted payment gateway supporting Credit Cards and PayPal. The system uses a simulated escrow logic to protect funds until the account credentials have been successfully handed over.
+Community Nexus: A real-time chat environment where players can discuss meta shifts, find teammates, or negotiate deals.
+Nexus AI Assistant: A built-in concierge (using gemini-3-flash-preview) that lives in the community chat. Users can mention @ai to get instant account valuations, safety tips, or game-specific advice.
